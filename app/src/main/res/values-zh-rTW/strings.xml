@@ -24,6 +24,8 @@
     <string name="bypass_shared_user_summary">允許套件使用與共用使用者不同的簽章。</string>
     <string name="disable_verification_agent">停用套件驗證代理程式</string>
     <string name="disable_verification_agent_summary">例如 Google Play 安全防護。</string>
+    <string name="disable_hyperos_adb_install_restrictions">停用 HyperOS ADB 安裝限制</string>
+    <string name="disable_hyperos_adb_install_restrictions_summary">略過 HyperOS 對透過 ADB 安裝應用程式的檢查</string>
     <string name="bypass_block">繞過黑名單</string>
     <string name="bypass_block_summary">繞過某些裝置如 Nothing Phone 上的黑名單</string>
     <string name="module_description">套件管理服務修改</string>
