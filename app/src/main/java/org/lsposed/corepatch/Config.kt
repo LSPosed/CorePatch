@@ -15,6 +15,7 @@ object Config {
     const val BYPASS_SHARED_USER = "bypass_shared_user"
     const val DISABLE_VERIFICATION_AGENT = "disable_verification_agent"
     const val DISABLE_DEVELOPER_VERIFICATION = "disable_developer_verification"
+    const val DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS = "disable_hyperos_adb_install_restrictions"
     const val BYPASS_BLOCK = "bypass_block"
 
     private val allConfig = arrayOf(
@@ -27,6 +28,7 @@ object Config {
         ALLOW_HIDDEN_APIS_FOR_SYSTEM_APPS,
         BYPASS_SHARED_USER,
         DISABLE_DEVELOPER_VERIFICATION,
+        DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS,
         BYPASS_BLOCK
     )
 
@@ -78,6 +80,10 @@ object Config {
 
     fun isDisableDeveloperVerificationEnabled(): Boolean {
         return prefs.getBoolean(DISABLE_DEVELOPER_VERIFICATION, false)
+    }
+
+    fun isDisableHyperOsAdbInstallRestrictionsEnabled(): Boolean {
+        return prefs.getBoolean(DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS, false)
     }
 
     fun isBypassBlockEnabled(): Boolean {

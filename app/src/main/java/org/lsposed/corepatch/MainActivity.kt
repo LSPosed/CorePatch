@@ -97,6 +97,11 @@ class MainActivity : Activity() {
             getString(R.string.disable_developer_verification_summary),
             Config.DISABLE_DEVELOPER_VERIFICATION
         )
+        val disableHyperOsAdbInstallRestrictions = SwitchData(
+            getString(R.string.disable_hyperos_adb_install_restrictions),
+            getString(R.string.disable_hyperos_adb_install_restrictions_summary),
+            Config.DISABLE_HYPEROS_ADB_INSTALL_RESTRICTIONS
+        )
         val bypassBlock = SwitchData(
             getString(R.string.bypass_block), getString(R.string.bypass_block_summary), Config.BYPASS_BLOCK
         )
@@ -113,6 +118,7 @@ class MainActivity : Activity() {
             bypassSharedUser,
             disableVerificationAgent,
             disableDeveloperVerification,
+            disableHyperOsAdbInstallRestrictions,
             bypassBlock
         )
 

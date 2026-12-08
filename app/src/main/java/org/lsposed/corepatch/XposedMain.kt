@@ -15,6 +15,7 @@ import org.lsposed.corepatch.hook.MessageDigestHook
 import org.lsposed.corepatch.hook.NtConfigListServiceImplHook
 import org.lsposed.corepatch.hook.PackageInstallerSessionHook
 import org.lsposed.corepatch.hook.PackageManagerServiceHook
+import org.lsposed.corepatch.hook.PackageManagerServiceImplHook
 import org.lsposed.corepatch.hook.PackageManagerServiceUtilsHook
 import org.lsposed.corepatch.hook.ReconcilePackageUtilsHook
 import org.lsposed.corepatch.hook.ScanPackageUtilsHook
@@ -51,6 +52,7 @@ class XposedMain : XposedModule() {
             NtConfigListServiceImplHook,
             PackageInstallerSessionHook,
             PackageManagerServiceHook,
+            PackageManagerServiceImplHook,
             PackageManagerServiceUtilsHook,
             ReconcilePackageUtilsHook,
             ScanPackageUtilsHook,
